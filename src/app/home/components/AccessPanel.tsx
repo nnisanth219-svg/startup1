@@ -140,7 +140,7 @@ export default function AccessPanel({ isOpen, onClose }: AccessPanelProps) {
               </label>
 
               <div className="mt-auto pt-4">
-                <button type="submit" className="btn-primary w-full justify-center">
+                <button type="submit" className="btn-primary w-full justify-center" suppressHydrationWarning>
                   Submit Request
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <path d="M5 12h14M12 5l7 7-7 7" />

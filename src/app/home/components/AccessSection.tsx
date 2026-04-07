@@ -41,7 +41,7 @@ export default function AccessSection({ onOpenPanel }: AccessSectionProps) {
               deal flow designed for institutional investors seeking infrastructure opportunities.
             </p>
             <div className="flex flex-wrap gap-4">
-              <button className="btn-primary" onClick={onOpenPanel}>
+              <button className="btn-primary" onClick={onOpenPanel} suppressHydrationWarning>
                 Request Full Access
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                   <path d="M5 12h14M12 5l7 7-7 7" />
@@ -52,6 +52,7 @@ export default function AccessSection({ onOpenPanel }: AccessSectionProps) {
                 onClick={() => {
                   document.getElementById('portfolio')?.scrollIntoView({ behavior: 'smooth' });
                 }}
+                suppressHydrationWarning
               >
                 Explore Free Tier
               </button>

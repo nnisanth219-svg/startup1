@@ -34,7 +34,7 @@ export default function HomePage() {
   }, [panelOpen]);
 
   return (
-    <div className="relative min-h-screen" style={{ background: 'var(--obsidian)' }}>
+    <div className="relative min-h-screen" style={{ background: 'var(--obsidian)' }} suppressHydrationWarning>
       {/* Noise texture overlay */}
       <div className="noise-overlay" aria-hidden="true" />
       {/* Vertical grid lines */}

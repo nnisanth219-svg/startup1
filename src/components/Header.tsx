@@ -80,6 +80,7 @@ export default function Header() {
             const el = document.getElementById('access');
             el?.scrollIntoView({ behavior: 'smooth' });
           }}
+          suppressHydrationWarning
         >
           Request Access
         </button>

@@ -203,6 +203,7 @@ export default function PortfolioSection({ onFilterInteract }: PortfolioSectionP
                 key={s}
                 className={`filter-chip ${activeSector === s ? 'active' : ''}`}
                 onClick={() => { setActiveSector(s); handleFilter(); }}
+                suppressHydrationWarning
               >
                 {s}
               </button>
@@ -215,6 +216,7 @@ export default function PortfolioSection({ onFilterInteract }: PortfolioSectionP
                 key={g}
                 className={`filter-chip ${activeGeo === g ? 'active' : ''}`}
                 onClick={() => { setActiveGeo(g); handleFilter(); }}
+                suppressHydrationWarning
               >
                 {g}
               </button>
