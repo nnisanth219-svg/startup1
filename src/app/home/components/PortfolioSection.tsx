@@ -258,6 +258,7 @@ export default function PortfolioSection({ onFilterInteract }: PortfolioSectionP
             <button
               className="btn-primary text-xs py-3 px-6"
               onClick={() => document.getElementById('access')?.scrollIntoView({ behavior: 'smooth' })}
+              suppressHydrationWarning
             >
               Unlock Full Portfolio
             </button>

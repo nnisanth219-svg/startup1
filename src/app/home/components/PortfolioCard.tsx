@@ -105,7 +105,7 @@ export default function PortfolioCard({ company }: PortfolioCardProps) {
               </div>
             </div>
           </div>
-          <button className="btn-secondary w-full justify-center text-xs py-3 mt-4">
+          <button className="btn-secondary w-full justify-center text-xs py-3 mt-4" suppressHydrationWarning>
             View Full Profile →
           </button>
         </div>
